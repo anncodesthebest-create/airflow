@@ -1,0 +1,6 @@
+{
+  "name": "AIRFLOW",
+  "description": "Touchless AI-powered hand and finger gesture computer control system — Control Without Touch.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
